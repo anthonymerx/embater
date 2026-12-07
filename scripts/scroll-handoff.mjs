@@ -51,7 +51,10 @@ for (const [engine, driver] of Object.entries({ chromium, firefox })) {
       assert.equal(sourceHash, source.sha256);
       await page.getByRole("button", { name: "Close printed source" }).click();
       const link = page.locator("#card .deeper a");
-      assert.equal(await link.getAttribute("href"), "https://anthonymerx.github.io/gonia/volute.html");
+      assert.equal(
+        await link.getAttribute("href"),
+        "https://anthonymerx.github.io/gonia/volute.html",
+      );
       await page
         .locator("#card")
         .screenshot({ path: resolve(output, `${engine}-${width}-source-boundary.png`) });
