@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser(description=__doc__)
-p.add_argument('--base',default='https://antonsoo.github.io/embater/')
+p.add_argument('--base',default='https://anthonymerx.github.io/embater/')
 p.add_argument('--source',required=True)
 p.add_argument('--encoding',choices=['gzip','identity'],default='gzip')
 p.add_argument('--include-progress',action='store_true')
@@ -67,7 +67,7 @@ if a.include_count:
               'examples/count-reference/reading.pdf']
 for path in paths:
     expected=subprocess.check_output(['git','show',f'{a.source}:{path}'],cwd=ROOT)
-    items.append(('source',path,expected,f'https://raw.githubusercontent.com/antonsoo/embater/{a.source}/{path}'))
+    items.append(('source',path,expected,f'https://raw.githubusercontent.com/anthonymerx/embater/{a.source}/{path}'))
 with ThreadPoolExecutor(max_workers=8) as pool:
     rows=list(pool.map(compare,items))
 result={'checkedAt':datetime.now(timezone.utc).isoformat(),'base':a.base,'source':a.source,'acceptEncoding':a.encoding,

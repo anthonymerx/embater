@@ -287,7 +287,7 @@ export function mountComparison(root: HTMLElement): void {
     const trial = bench.snapshot();
     const reference = bench.heldSnapshot();
     const work = countWork(capture(), bench.referenceChoice());
-    const reopen = new URL("https://antonsoo.github.io/embater/compare.html");
+    const reopen = new URL("https://anthonymerx.github.io/embater/compare.html");
     reopen.search = location.search;
     const controller = new AbortController();
     saving = controller;

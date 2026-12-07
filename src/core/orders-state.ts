@@ -158,7 +158,7 @@ export function orderRecord(state: OrderState) {
     selectedPart: state.part,
     trialRatio: state.trial,
     trialTarget: state.trialTarget,
-    reopenUrl: `https://antonsoo.github.io/embater/${ordersHash(state)}`,
+    reopenUrl: `https://anthonymerx.github.io/embater/${ordersHash(state)}`,
   };
 }
 

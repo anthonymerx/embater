@@ -44,7 +44,7 @@ export interface Term {
   deeper?: { label: string; url: string };
 }
 
-const GONIA = "https://antonsoo.github.io/gonia/";
+const GONIA = "https://anthonymerx.github.io/gonia/";
 
 export const GREEK_TERMS: Term[] = [
   {

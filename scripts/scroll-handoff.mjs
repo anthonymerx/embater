@@ -51,13 +51,13 @@ for (const [engine, driver] of Object.entries({ chromium, firefox })) {
       assert.equal(sourceHash, source.sha256);
       await page.getByRole("button", { name: "Close printed source" }).click();
       const link = page.locator("#card .deeper a");
-      assert.equal(await link.getAttribute("href"), "https://antonsoo.github.io/gonia/volute.html");
+      assert.equal(await link.getAttribute("href"), "https://anthonymerx.github.io/gonia/volute.html");
       await page
         .locator("#card")
         .screenshot({ path: resolve(output, `${engine}-${width}-source-boundary.png`) });
       await link.focus();
       await page.keyboard.press("Enter");
-      await page.waitForURL("https://antonsoo.github.io/gonia/volute.html");
+      await page.waitForURL("https://anthonymerx.github.io/gonia/volute.html");
       assert.match(await page.locator(".vo-intro").textContent(), /1889 English Vignola/);
       await page.getByText("Other starting sheets", { exact: true }).click();
       await page.locator("#vo-complete").click();
@@ -101,7 +101,7 @@ for (const [engine, driver] of Object.entries({ chromium, firefox })) {
         width,
         ancientSourceSha256: sourceHash,
         boundary: note,
-        handoff: "https://antonsoo.github.io/gonia/volute.html",
+        handoff: "https://anthonymerx.github.io/gonia/volute.html",
         laterPlateSha256: laterHash,
         finalJoin,
         localAlignmentShown: true,

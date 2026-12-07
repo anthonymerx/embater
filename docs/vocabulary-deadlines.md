@@ -17,6 +17,6 @@ backup and explicit valid restore. All four ordinary source/native-file/offline
 journeys also pass in the same run. See the [receipt](vocabulary-audit/public-deadlines.json)
 and [driver output](vocabulary-audit/public-deadlines.txt).
 
-`npm run test:vocabulary -- https://antonsoo.github.io/embater/ /tmp/embater-deadlines`
+`npm run test:vocabulary -- https://anthonymerx.github.io/embater/ /tmp/embater-deadlines`
 now includes these elapsed-deadline and successful retry cases. This extends the
 verification driver; no application code or reviewed Pages byte changed.

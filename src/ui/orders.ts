@@ -150,7 +150,7 @@ ${vitruvian ? readingTable("eustyle") : ""}
 <p><button type="button" class="read-source" data-source-rule="corner-columns">Read the corner addition on printed page 67</button> <button type="button" class="read-source" data-source-rule="ionic-epistyle">Read architrave heights on printed page 72</button></p>`;
   const scrollReading =
     s.order === "ionic"
-      ? `<p>The two-turn volute is a modern schematic: it continues the half-eye decrease through eight quarters about one fixed eye centre. Vitruvius does not state that total or locate a complete set of compass centres. <button type="button" class="read-source" data-source-rule="volute-figure">Read the promised figure on printed page 72</button> <a href="${esc(term("volute")?.deeper?.url ?? "https://antonsoo.github.io/gonia/volute.html")}">Compare a later twelve-arc compass construction in Gonia</a>.</p>`
+      ? `<p>The two-turn volute is a modern schematic: it continues the half-eye decrease through eight quarters about one fixed eye centre. Vitruvius does not state that total or locate a complete set of compass centres. <button type="button" class="read-source" data-source-rule="volute-figure">Read the promised figure on printed page 72</button> <a href="${esc(term("volute")?.deeper?.url ?? "https://anthonymerx.github.io/gonia/volute.html")}">Compare a later twelve-arc compass construction in Gonia</a>.</p>`
       : "";
   const cap = ionicCapitalUnits(e.taper.columnFeet);
   const facts: [string, string][] = [

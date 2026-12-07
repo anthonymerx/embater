@@ -8,7 +8,7 @@ saved experiment notes, code comments and audit.
 
 ## Read the distinction
 
-[Open the selected Ionic volute](https://antonsoo.github.io/embater/#order=ionic&view=detail&part=volute).
+[Open the selected Ionic volute](https://anthonymerx.github.io/embater/#order=ionic&view=detail&part=volute).
 Read the card and its three passages; **Read complete printed page 72** opens
 Vitruvius's promise of a figure and explanation. The brackets around supplied
 words in the page-71 excerpt remain visible, and the complete apparatus can be
@@ -43,7 +43,7 @@ recipe.
 ## Continue in the existing compass workshop
 
 The **Compare a later twelve-arc compass construction in Gonia** link opens
-[the compass desk](https://antonsoo.github.io/gonia/volute.html). Its introductory
+[the compass desk](https://anthonymerx.github.io/gonia/volute.html). Its introductory
 note identifies the much later guide; it does not claim to restore Vitruvius's
 missing figure. Embater's selected eye also offers this handoff.
 

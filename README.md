@@ -3,7 +3,7 @@
 **Draw Greek temples from Vitruvius's own rules, check those rules against real buildings, and learn the Greek, Latin and native name of every part.**
 
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-1f4e9c)](LICENSE)
-[![Live site](https://img.shields.io/badge/live-antonsoo.github.io%2Fembater-b3321f)](https://antonsoo.github.io/embater/)
+[![Live site](https://img.shields.io/badge/live-anthonymerx.github.io%2Fembater-b3321f)](https://anthonymerx.github.io/embater/)
 
 ![A Doric hexastyle front computed from Vitruvius, with the triglyphs selected and their Greek name, sources and Euripides quotation beside it](docs/assets/orders-doric.png)
 
@@ -16,12 +16,12 @@ selected model; grey geometry includes illustrative choices. It names every part
 languages of the people who built it. It then checks two of his rules against
 measurements of real temples.
 
-**[Open the site](https://antonsoo.github.io/embater/)**: [Orders](https://antonsoo.github.io/embater/) ·
-[Plans and evidence](https://antonsoo.github.io/embater/plans.html) ·
-[Count the spaces](https://antonsoo.github.io/embater/compare.html) ·
-[Doorways](https://antonsoo.github.io/embater/doorways.html) ·
-[World](https://antonsoo.github.io/embater/world.html) ·
-[Drill](https://antonsoo.github.io/embater/drill.html)
+**[Open the site](https://anthonymerx.github.io/embater/)**: [Orders](https://anthonymerx.github.io/embater/) ·
+[Plans and evidence](https://anthonymerx.github.io/embater/plans.html) ·
+[Count the spaces](https://anthonymerx.github.io/embater/compare.html) ·
+[Doorways](https://anthonymerx.github.io/embater/doorways.html) ·
+[World](https://anthonymerx.github.io/embater/world.html) ·
+[Drill](https://anthonymerx.github.io/embater/drill.html)
 
 ## How tall is the ornament?
 
@@ -37,7 +37,7 @@ inspect complete printed page 74, and keep the current SVG or full-precision CSV
 source pages, fonts and licenses in one script-free HTML file. It opens directly
 from disk. Palmettes and mounting details remain explicit modern choices.
 
-[Open the roof workshop](https://antonsoo.github.io/embater/#order=doric&columns=6&view=roof).
+[Open the roof workshop](https://anthonymerx.github.io/embater/#order=doric&columns=6&view=roof).
 [Audit findings, source boundaries and operated evidence](docs/roof-audit.md) ·
 [Verified publication](docs/roof-publication.md).
 
@@ -49,7 +49,7 @@ connects its source passages to the separate later compass workshop in Gonia.
 
 ## Find a column's eye
 
-[Study the Ionic eye](https://antonsoo.github.io/embater/drill.html#deck=ionic&lang=la&mode=study&part=oculus):
+[Study the Ionic eye](https://anthonymerx.github.io/embater/drill.html#deck=ionic&lang=la&mode=study&part=oculus):
 select **Local detail**, enlarge it, and read *centrum oculi*, “the centre of the
 eye”. The Latin ending connects the stored name *oculus* to its actual phrase.
 The crop uses the same drawing geometry; it adds no carving or historical detail.
@@ -108,14 +108,14 @@ It opens without scripts or a connection after decompression:
 gzip -dc examples/doorways/reading.html.gz > /tmp/embater-doorway-reading.html
 ```
 
-**[Try the doorway desk](https://antonsoo.github.io/embater/doorways.html)** or
-**[compare the measured opening](https://antonsoo.github.io/embater/doorways.html#measured-doorway)**.
+**[Try the doorway desk](https://anthonymerx.github.io/embater/doorways.html)** or
+**[compare the measured opening](https://anthonymerx.github.io/embater/doorways.html#measured-doorway)**.
 [Source, model and public review](docs/doorway-review.md) records the original
 pages, modelling choices, operated browser journeys and hosted-byte checks.
 
 ## A description is not a complete plan
 
-[What do the words actually fix?](https://antonsoo.github.io/embater/plans.html#type=dipteral&clear=2&flank=17)
+[What do the words actually fix?](https://anthonymerx.github.io/embater/plans.html#type=dipteral&clear=2&flank=17)
 lets you vary the spacing and the unstated flank counts while inspecting what is
 prescribed, calculated or chosen. A dipteral outer rectangle of 8 × 15 yields
 34 columns on the inner ring; 8 × 17 yields 38. These match the editor's and the
@@ -133,7 +133,7 @@ these choices without changing the URL while you experiment.
 ## Count the spaces
 
 Six columns enclose five spaces. Doubling those spaces predicts eleven columns
-along a side; doubling the columns gives twelve. [The comparison](https://antonsoo.github.io/embater/compare.html)
+along a side; doubling the columns gives twelve. [The comparison](https://anthonymerx.github.io/embater/compare.html)
 lets you try both readings of III.4.3, choose any of the 31 Perseus records,
 include or exclude the two uncertain restorations, and inspect the exact source
 quotation. Four of the 29 unflagged records match eleven; four match twelve.
@@ -152,7 +152,7 @@ external source links still need a connection.
 ## Twice as long, measured where?
 
 The count comparison now has a measuring bench at
-[the existing count room](https://antonsoo.github.io/embater/compare.html#count-measuring). With 6 × 11 columns and a uniform 3 D pitch,
+[the existing count room](https://anthonymerx.github.io/embater/compare.html#count-measuring). With 6 × 11 columns and a uniform 3 D pitch,
 measure the same trial three ways:
 
 | Endpoints | Width | Length | Length / width |
@@ -240,7 +240,7 @@ shape, and a reveal lets you inspect the sources without grading. Each language
 and direction keeps separate practice boxes; save and restore all of them as a
 validated JSON file. An explicit link shares the exercise settings.
 
-[Open the Doric vocabulary](https://antonsoo.github.io/embater/drill.html#deck=doric&lang=la&mode=study).
+[Open the Doric vocabulary](https://anthonymerx.github.io/embater/drill.html#deck=doric&lang=la&mode=study).
 [Use cases, original grading failure and verification](docs/drill-review.md)
 record the earlier local review; [the source-reading audit](docs/vocabulary-audit.md)
 records the later retained-source workflow. The selection weights favor
@@ -345,7 +345,7 @@ Tests (`npm test`) check the claims above, not just that things render:
 ## Run it
 
 ```sh
-git clone https://github.com/antonsoo/embater.git && cd embater
+git clone https://github.com/anthonymerx/embater.git && cd embater
 npm ci
 npm run dev        # http://127.0.0.1:4412/embater/
 ```
@@ -375,14 +375,14 @@ npm run dev        # http://127.0.0.1:4412/embater/
 
 ## Related
 
-[Gonia](https://github.com/antonsoo/gonia) works single problems from Vitruvius in
+[Gonia](https://github.com/anthonymerx/gonia) works single problems from Vitruvius in
 depth: the Doric corner, entasis on the Parthenon, the volute with a compass, the Babylon
 tower. Embater links to those rooms from the relevant parts.
-[Stoicheia](https://github.com/antonsoo/stoicheia) reads Euclid in Greek and Latin.
+[Stoicheia](https://github.com/anthonymerx/stoicheia) reads Euclid in Greek and Latin.
 
 ## License
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`58aa6da`](https://github.com/antonsoo/embater/tree/58aa6da) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`58aa6da`](https://github.com/anthonymerx/embater/tree/58aa6da) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 Code: [PolyForm Noncommercial 1.0.0](LICENSE). The Perseus-derived data (`data/perseus-temples.json`,
 `src/data/temples.ts`) is © Tufts University, CC BY-SA 3.0 US, and is shared under the

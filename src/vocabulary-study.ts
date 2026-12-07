@@ -100,7 +100,7 @@ export async function vocabularyStudy(
     .replaceAll("</details>", "</section>")
     .replaceAll("<summary>", "<h3>")
     .replaceAll("</summary>", "</h3>");
-  const reopen = `https://antonsoo.github.io/embater/drill.html${settingsHash({ deck: study.deck, language: study.language, mode: "study", romanized: true, part: study.term.id })}`;
+  const reopen = `https://anthonymerx.github.io/embater/drill.html${settingsHash({ deck: study.deck, language: study.language, mode: "study", romanized: true, part: study.term.id })}`;
   const csv = dataUrl(new TextEncoder().encode(vocabularyCsv(study)), "text/csv;charset=utf-8");
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(study.term.english)} · Embater illustrated study</title><style>
 ${fonts.map((font) => `@font-face{font-family:Reading;src:url(${font.data}) format('woff2');font-weight:400 700;unicode-range:${font.range}}`).join("")}
