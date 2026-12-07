@@ -25,4 +25,4 @@ export const PLAN_FONTS = [
   },
 ] as const;
 export const FONT_LICENSE_HASH = "da7e59f7ecc5b53057ca9c667cf4cfd585fdf4e521187ec7f1d5c0a8f7dc99bf";
-export const CODE_LICENSE_HASH = "dd67b8ad08326fe7c8582fe64b5a4d2a76c9f0e22e04defe1f0b006d1dafec05";
+export const CODE_LICENSE_HASH = "50073e34ec79b9aee49069a223dbd801decba0e551b883f243f9d365b8b9af6e";
