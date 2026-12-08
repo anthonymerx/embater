@@ -25,7 +25,7 @@ extension has not been published; the live app may not yet understand its new
 measurement fields. The local file and its embedded native downloads need no
 connection. External source links require one.
 
-Original code, diagram and English: Copyright 2026 Anthony Mercer, PolyForm
+Original code, diagram and English: Copyright 2026-2027 Anthony Mercer, PolyForm
 Noncommercial 1.0.0; full license retained in the HTML. Latin scan: public-domain
 Krohn 1912 edition. Catalogue quotation: Perseus Digital Library / Tufts University,
 CC BY-SA 3.0 US. Embedded EB Garamond: SIL Open Font License 1.1, retained in HTML.

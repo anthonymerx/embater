@@ -38,6 +38,7 @@ source pages, fonts and licenses in one script-free HTML file. It opens directly
 from disk. Palmettes and mounting details remain explicit modern choices.
 
 [Open the roof workshop](https://anthonymerx.github.io/embater/#order=doric&columns=6&view=roof).
+[Reopen the saved Ionic roof](https://anthonymerx.github.io/embater/#order=ionic&columns=4&spacing=eustyle&base=attic&feet=2.5&view=roof&trial=0.65).
 [Audit findings, source boundaries and operated evidence](docs/roof-audit.md) ·
 [Verified publication](docs/roof-publication.md).
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 794" role="img" aria-labelledby="measure-title measure-desc">
   <title id="measure-title">Same columns, different measuring endpoints</title><desc id="measure-desc">Modern trial, six by 17 columns. Outside shaft faces: width 16 D, length 49 D, ratio 3.0625. Pitch and platform margin are chosen, not surveyed. Fixed drawing scale.</desc>
-  <metadata>Original diagram: Copyright 2026 Anthony Mercer; PolyForm Noncommercial 1.0.0. Companion text: Vitruvius III.4.3. The count comes from the selected comparison. Geometry and measuring endpoints are modern trial assumptions. Trial settings: {"basis":"record","edge":"faces","frontPitch":3,"flankPitch":3,"margin":1,"equal":true}; flank columns: 17.</metadata>
+  <metadata>Original diagram: Copyright 2026-2027 Anthony Mercer; PolyForm Noncommercial 1.0.0. Companion text: Vitruvius III.4.3. The count comes from the selected comparison. Geometry and measuring endpoints are modern trial assumptions. Trial settings: {"basis":"record","edge":"faces","frontPitch":3,"flankPitch":3,"margin":1,"equal":true}; flank columns: 17.</metadata>
   <rect width="520" height="794" fill="#f8f9f5"/>
   <g font-family="Georgia,serif" fill="#1f2328">
   <text x="24" y="30" font-size="17">6 × 17 columns · not double the spaces</text>

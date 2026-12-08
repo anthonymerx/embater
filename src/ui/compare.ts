@@ -120,7 +120,7 @@ async function sheet(
   <details><summary>Exact saved choices</summary><pre id="count-trial-settings">${esc(JSON.stringify({ ...trial, countReading: reading, temple: key(row), reference: reference ?? null }, null, 2))}</pre></details>
   <h2>Vitruvius III.4.3</h2><p lang="la">${esc(LATIN)}</p><p>${esc(ENGLISH)}</p>
   <p class="small">Latin: Krohn (1912), p. 69; new English translation, not independently reviewed. <a href="${witness}">Printed witness</a>.</p>
-  <p class="small">${esc(attribution)} <a href="https://creativecommons.org/licenses/by-sa/3.0/us/">Data license</a>. Original diagram and English: Copyright 2026 Anthony Mercer, PolyForm Noncommercial 1.0.0. This file retains both drawings, the trial, the selected record, one complete Latin source page, fonts and full licenses. It needs no network to read, download its native files or print. External source links need a connection.</p>
+  <p class="small">${esc(attribution)} <a href="https://creativecommons.org/licenses/by-sa/3.0/us/">Data license</a>. Original diagram and English: Copyright 2026-2027 Anthony Mercer, PolyForm Noncommercial 1.0.0. This file retains both drawings, the trial, the selected record, one complete Latin source page, fonts and full licenses. It needs no network to read, download its native files or print. External source links need a connection.</p>
   <p><a href="${esc(reopen)}">Reopen this complete comparison</a></p>${assets.licenses}${assets.source}</body></html>`;
 }
 
